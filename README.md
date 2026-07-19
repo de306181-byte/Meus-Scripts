@@ -6,5 +6,5 @@
 ```Lua
 loadstring(game:HttpGet("https://pastebin.com/raw/QyErUkjH"))()
 ```
-## ESSW SCRIPT É FEITO COM RAYFIELD
+## ESSE SCRIPT É FEITO COM RAYFIELD
 ---------------------------------------
